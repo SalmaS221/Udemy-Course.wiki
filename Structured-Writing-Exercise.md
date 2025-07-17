@@ -1,5 +1,5 @@
 # Using the Calculator App
----
+
 In this topic you find information about the calculator app. This application is the best way for you to perform arithmetical operations such as addition, subtraction, multiplication, and division of numbers. 
 
 To sum up two numbers you must first start the application. Enter the first number, the press the + button. You can also subtract numbers - press the - button in this case. 
@@ -13,9 +13,9 @@ The results you get in the end are the perfectly calculated numbers that you nee
 This is such a great and simple-to-use software! Checkout our advanced operatios too!
 
 #Applied Style Guide on Using the Calculator App
----
+
 ## About the Calculator 
----
+
 In this guide, you can find information about the calcutor app. 
 
 This application allows you to perform arithmetical operations such as: 
@@ -26,13 +26,13 @@ This application allows you to perform arithmetical operations such as:
 - division of numbers,
 
 ## How to Add Numbers
----
+
 1. Start the application.
 2. Enter the first number
 3. Tap the + button
 
 ## How to Subtract Numbers
----
+
 You can also substract numbers - press the - button in this case.
 
 1. Start the application.
