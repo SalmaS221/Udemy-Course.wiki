@@ -17,7 +17,7 @@ Here is my text.
 
 <div align-"left">
         <a href="https://www.youtube.com/watch?v=vhuuVolBWTE">
-                <img src="https://img.youtube.com/v1/vhuuVolBWT/0.jpg" style="width:100%;">
+                <img src="https://img.youtube.com/v1/vhuuVolBWTE/0.jpg" style="width:100%;">
 </a>
 </div>
 
